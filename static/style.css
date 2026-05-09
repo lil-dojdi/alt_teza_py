@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+form {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+select,
+button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h3 {
+    color: #555;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+}
+
+.chart {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+table.data {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table.data th,
+table.data td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table.data th {
+    background: #007bff;
+    color: white;
+}
+
+table.data tr:nth-child(even) {
+    background: #f2f2f2;
+}

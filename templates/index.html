@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Analysis</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Sales Analysis Dashboard</h1>
+
+        <form method="GET">
+
+            <select name="city">
+
+                <option value="All">All Cities</option>
+
+                {% for city in cities %}
+                    <option value="{{ city }}"
+                    {% if city == selected_city %}
+                        selected
+                    {% endif %}
+                    >
+                        {{ city }}
+                    </option>
+                {% endfor %}
+
+            </select>
+
+            <button type="submit">Filter</button>
+
+        </form>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p>{{ total_orders }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Income</h3>
+                <p>${{ total_income }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Best Product</h3>
+                <p>{{ best_product }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Best Category</h3>
+                <p>{{ best_category }}</p>
+            </div>
+
+            <div class="card">
+                <h3>Top City</h3>
+                <p>{{ best_city }}</p>
+            </div>
+
+        </div>
+
+        <h2>Sales Chart</h2>
+
+        <img src="{{ url_for('static', filename=graph) }}" class="chart">
+
+        <h2>Orders Table</h2>
+
+        <div class="table-container">
+            {{ tables|safe }}
+        </div>
+
+        <h2>Category Summary</h2>
+
+        <div class="table-container">
+            {{ category_table|safe }}
+        </div>
+
+    </div>
+
+</body>
+</html>
